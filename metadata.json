@@ -1,0 +1,6 @@
+{
+  "name": "itc-war-room",
+  "description": "Client-side GST Input Tax Credit reconciliation workspace. Zero backend, zero database, data stays strictly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
